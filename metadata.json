@@ -1,0 +1,7 @@
+{
+  "name": "ComicLingo",
+  "description": "Aprende inglés leyendo cómics. Captura expresiones con tu cámara o texto y practica con ejercicios generados por IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
